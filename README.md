@@ -1,0 +1,1 @@
+- just run "sh build.bash" and it should work
